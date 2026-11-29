@@ -26,7 +26,7 @@
 | 要做的事 | 起步資料 | 視需要再讀 |
 |---|---|---|
 | 寫新故事（主控） | `method/LOOP.md`、`method/reading_protocol.md`、`source_guide.md` | 首次建立人物核心時讀對應時期人物原檔與世界核心設定；依大綱選相關原文 |
-| 擔任寫手 | 自己的 `method/writer_prompt.md` 模板、已定案的大綱、人物核心與本篇摘錄 | 按包內回查路線補原檔；技法需要時讀 `WRITING_GUIDE.md` 或範文 |
+| 擔任寫手 | 自己的 `method/writer_prompt.md` 模板、已定案的大綱、人物核心與本篇摘錄 | 按包內回查路線補原檔；技法需要時讀 `WRITING_GUIDE.md`，從 `examples/README.md` 按需選範文 |
 | 寫前傳或回憶 | 同上，但資料包以當期設定與歷史事件索引為來源 | 涉及哪些時期就核對哪些時期，不倒套現在篇 |
 | 續寫 | 該篇上一段全文、必要對帳與早期摘要、沿用已核對版本的本篇資料 | 依新增人物、能力、時期與情節依賴補讀 |
 | 沒給方向，要 AI 自己出題 | `method/proposer_prompt.md`、`method/idea_log.md` 的近作與保留題目 | 核實關鍵假設。Charles 還在選題時交他決定，明確委託自選並直接交正文時由主控定案 |
@@ -63,10 +63,15 @@ method/
   verify_prose.py         可選字面與自我重複提醒：不以句型、密度或重複判定文學合格與否
   iteration_log.md        方法學的驗證與修訂紀錄
 examples/
-  selected_examples.md         20 組範文精選片段（含近作不同衝突生成方式、早期連載黑暗與動作美學）
-  full_examples_archive.md     11 篇範文與對照稿全文（約 41 萬字元，需要時才讀）
-  examples_editorial_analysis.md  逐篇精讀：好在哪裡、失敗稿怎麼走偏
-  loop_benchmark_shinagawa.md  品川五輪競稿實測正文與逐輪標註（第四輪是反面教材）
+  README.md                   範文導覽：核心全文、專項文選、歷史研究（按需取用）
+  selected_examples.md       23組片段的編號索引（相容舊連結）
+  combat.md / ghost.md        戰鬥美學、幽靈舞台感與威懾
+  character.md / intimacy.md  人物選擇、衝突生成、私人生活
+  school_comedy.md             校園喜劇、少女群像
+  military_dark.md             軍旅群像、黑暗與黑色幽默
+  full_examples_archive.md    11篇歷史全文及對照稿
+  examples_editorial_analysis.md  歷史編輯研究
+  loop_benchmark_shinagawa.md  品川五輪競稿研究
 stories/                  定稿正文，一篇一檔；開頭列出該篇新創、不升格正典的元素
 workshop/                 連載續寫帳本與具代表性的方法學實驗紀錄（草稿、審稿、計票），不是正文或正典
 templates/character_sheet.md  新角色設定卡模板
