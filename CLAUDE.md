@@ -2,7 +2,7 @@
 
 先完整閱讀根目錄 `README.md`，依其中的設定權責、任務閱讀表與共同規則工作。
 
-- 唯一持續維護來源：`XDkab1g0n/yukina-zero-night`，分支 `main`，資料位於 repo 根目錄。
+- 唯一持續維護來源：`XDkab1g0n/yukina-zero-night`，正式分支 `main`，資料位於 repo 根目錄；本分支 `writing-flow-v6-no-k` 為指定實驗，使用本分支固定版本的 README 與流程。
 - 寫作、設定問答、審稿與多代理流程依 README 指向的檔案執行。
 - 使用繁體中文與台灣用語。本文只設定入口，不改寫任何人物或世界設定。
 - `workshop/` 為公開工作紀錄。`*_PRIVATE.*`、憑證及個人資料不得提交；匿名對照表在本地或私人工作區維護。
