@@ -1,0 +1,29 @@
+current_canon.md|heading|1.1 身份|雪奈基本身分與年齡外觀
+current_canon.md|heading|1.2 身體本質|自然人本質與異常生理邊界
+current_canon.md|heading|2.1 整體印象|嬌小體格與發力反差
+current_canon.md|heading|2.2 臉與表情|五官與即時表情切換
+current_canon.md|heading|2.3 銀髮與高雙馬尾|高速視覺殘影與低調束髮
+current_canon.md|heading|2.5 生理能力與恢復|感知與血肉傷痛限制
+current_canon.md|heading|3.1 底色|自律好奇好勝與暴力態度
+current_canon.md|heading|3.2 十八歲的少女感|十八歲鮮活反應
+current_canon.md|heading|3.3 慵懶與毒舌|觀察力與戲弄／動怒差異
+current_canon.md|heading|4.1 基本聲音|自然聲線與對話節奏
+current_canon.md|heading|4.2 幽默|即興撿笑點方式
+current_canon.md|heading|4.3 戰鬥中的垃圾話|交手對話與欣賞高手的反應
+current_canon.md|heading|5.3 低調行動|光效關閉與融入人群邊界
+current_canon.md|heading|6. 銀色幽靈|銀色幽靈身份核心、自由、舞台感與面對真正高手
+current_canon.md|heading|8.2 身體性能、極速與防禦|原生輸出、幽靈舞步與機動防禦
+current_canon.md|heading|8.3 戰鬥技藝|踢技立體身法、擒拿摔投與槍刃線體
+current_canon.md|heading|9. 戰力尺度|對頂級自然人／S級殺手與各層級尺度
+current_canon.md|heading|10.1 跨身分共用武裝|白夜極夜、夜影與極光
+current_canon.md|heading|10.2 銀色幽靈裝備|銀色幽靈剪影、夢魘舞者、紫電、防護服與臨場工具
+current_canon.md|heading|11. 樞紐與導航員|樞紐狀態光與導航員互動聲音
+current_canon.md|heading|12. 傷勢、資源與風險|體輕外力位移、高危區與裝備散熱限制
+world/組織/組織_銜尾蛇_v2_0.md|heading|四、委託制度|契約生效、權利與義務（不違約不轉售）
+world/組織/組織_銜尾蛇_v2_0.md|heading|五、禁止與限制委託|禁止項與對S級幹部正式委託之區分
+world/組織/組織_銜尾蛇_v2_0.md|heading|六、中立規則與執行|神諭中立規則、不得利用中立區設伏與懲戒
+world/組織/組織_銜尾蛇_v2_0.md|heading|九、銀色幽靈／朔夜雪奈的特殊地位|雪奈與銜尾蛇的規則邊界
+world/組織/組織_銜尾蛇_v2_0.md|heading|5. 調酒師|神諭管理者外觀、地位與對雪奈的態度
+world/地點/地點_神諭.md|heading|神諭（新宿歌舞伎町｜銜尾蛇殺手專用酒吧）|神諭入口、裝潢、氣氛與中立定位
+world/世界觀_核心設定_v0.5.md|heading|2.1 新舊交錯的都市|新東京與新宿立體街道質地
+world/世界觀_核心設定_v0.5.md|heading|6.3 地下世界：暴力的契約市場|地下契約市場與神諭入口地位

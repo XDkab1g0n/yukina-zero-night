@@ -1,0 +1,315 @@
+{
+  "format": 1,
+  "source_head": "6216bd6018cd125483c190a7c7c4a00ad2e3ff5f",
+  "spec_sha256": "a6c0f235f5ef4d3cb2dc55656d67dbbc207f55a5e26a80c12de3f154fa54364c",
+  "spec_text": "current_canon.md|heading|1.1 身份|雪奈基本身分與年齡外觀\ncurrent_canon.md|heading|1.2 身體本質|自然人本質與異常生理邊界\ncurrent_canon.md|heading|2.1 整體印象|嬌小體格與發力反差\ncurrent_canon.md|heading|2.2 臉與表情|五官與即時表情切換\ncurrent_canon.md|heading|2.3 銀髮與高雙馬尾|高速視覺殘影與低調束髮\ncurrent_canon.md|heading|2.5 生理能力與恢復|感知與血肉傷痛限制\ncurrent_canon.md|heading|3.1 底色|自律好奇好勝與暴力態度\ncurrent_canon.md|heading|3.2 十八歲的少女感|十八歲鮮活反應\ncurrent_canon.md|heading|3.3 慵懶與毒舌|觀察力與戲弄／動怒差異\ncurrent_canon.md|heading|4.1 基本聲音|自然聲線與對話節奏\ncurrent_canon.md|heading|4.2 幽默|即興撿笑點方式\ncurrent_canon.md|heading|4.3 戰鬥中的垃圾話|交手對話與欣賞高手的反應\ncurrent_canon.md|heading|5.3 低調行動|光效關閉與融入人群邊界\ncurrent_canon.md|heading|6. 銀色幽靈|銀色幽靈身份核心、自由、舞台感與面對真正高手\ncurrent_canon.md|heading|8.2 身體性能、極速與防禦|原生輸出、幽靈舞步與機動防禦\ncurrent_canon.md|heading|8.3 戰鬥技藝|踢技立體身法、擒拿摔投與槍刃線體\ncurrent_canon.md|heading|9. 戰力尺度|對頂級自然人／S級殺手與各層級尺度\ncurrent_canon.md|heading|10.1 跨身分共用武裝|白夜極夜、夜影與極光\ncurrent_canon.md|heading|10.2 銀色幽靈裝備|銀色幽靈剪影、夢魘舞者、紫電、防護服與臨場工具\ncurrent_canon.md|heading|11. 樞紐與導航員|樞紐狀態光與導航員互動聲音\ncurrent_canon.md|heading|12. 傷勢、資源與風險|體輕外力位移、高危區與裝備散熱限制\nworld/組織/組織_銜尾蛇_v2_0.md|heading|四、委託制度|契約生效、權利與義務（不違約不轉售）\nworld/組織/組織_銜尾蛇_v2_0.md|heading|五、禁止與限制委託|禁止項與對S級幹部正式委託之區分\nworld/組織/組織_銜尾蛇_v2_0.md|heading|六、中立規則與執行|神諭中立規則、不得利用中立區設伏與懲戒\nworld/組織/組織_銜尾蛇_v2_0.md|heading|九、銀色幽靈／朔夜雪奈的特殊地位|雪奈與銜尾蛇的規則邊界\nworld/組織/組織_銜尾蛇_v2_0.md|heading|5. 調酒師|神諭管理者外觀、地位與對雪奈的態度\nworld/地點/地點_神諭.md|heading|神諭（新宿歌舞伎町｜銜尾蛇殺手專用酒吧）|神諭入口、裝潢、氣氛與中立定位\nworld/世界觀_核心設定_v0.5.md|heading|2.1 新舊交錯的都市|新東京與新宿立體街道質地\nworld/世界觀_核心設定_v0.5.md|heading|6.3 地下世界：暴力的契約市場|地下契約市場與神諭入口地位\n",
+  "sources": {
+    "current_canon.md": "5eb9911fb79212ac0b6ea57333e7a2af7b43de19f0dca0bb132afe285c273908",
+    "world/組織/組織_銜尾蛇_v2_0.md": "3f2f0beb6ebdf2f824a1da0c31c086aeb6616e79d3e38bba9e191317e992209a",
+    "world/地點/地點_神諭.md": "16bcc655fb30fd91679469dc6f5b78351c1536f2fd77442963d643d7e37cbfc3",
+    "world/世界觀_核心設定_v0.5.md": "bb6cfc70fdd326ce2adfacdccf7d8a9f12fa864f64a0abcc1bd95b098f82c617"
+  },
+  "selections": [
+    {
+      "path": "current_canon.md",
+      "start": 36,
+      "end": 51,
+      "selector": [
+        "heading",
+        "1.1 身份"
+      ],
+      "description": "雪奈基本身分與年齡外觀"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 52,
+      "end": 79,
+      "selector": [
+        "heading",
+        "1.2 身體本質"
+      ],
+      "description": "自然人本質與異常生理邊界"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 88,
+      "end": 108,
+      "selector": [
+        "heading",
+        "2.1 整體印象"
+      ],
+      "description": "嬌小體格與發力反差"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 109,
+      "end": 140,
+      "selector": [
+        "heading",
+        "2.2 臉與表情"
+      ],
+      "description": "五官與即時表情切換"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 141,
+      "end": 172,
+      "selector": [
+        "heading",
+        "2.3 銀髮與高雙馬尾"
+      ],
+      "description": "高速視覺殘影與低調束髮"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 190,
+      "end": 209,
+      "selector": [
+        "heading",
+        "2.5 生理能力與恢復"
+      ],
+      "description": "感知與血肉傷痛限制"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 212,
+      "end": 227,
+      "selector": [
+        "heading",
+        "3.1 底色"
+      ],
+      "description": "自律好奇好勝與暴力態度"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 228,
+      "end": 241,
+      "selector": [
+        "heading",
+        "3.2 十八歲的少女感"
+      ],
+      "description": "十八歲鮮活反應"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 242,
+      "end": 257,
+      "selector": [
+        "heading",
+        "3.3 慵懶與毒舌"
+      ],
+      "description": "觀察力與戲弄／動怒差異"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 290,
+      "end": 297,
+      "selector": [
+        "heading",
+        "4.1 基本聲音"
+      ],
+      "description": "自然聲線與對話節奏"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 298,
+      "end": 305,
+      "selector": [
+        "heading",
+        "4.2 幽默"
+      ],
+      "description": "即興撿笑點方式"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 306,
+      "end": 315,
+      "selector": [
+        "heading",
+        "4.3 戰鬥中的垃圾話"
+      ],
+      "description": "交手對話與欣賞高手的反應"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 350,
+      "end": 362,
+      "selector": [
+        "heading",
+        "5.3 低調行動"
+      ],
+      "description": "光效關閉與融入人群邊界"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 363,
+      "end": 406,
+      "selector": [
+        "heading",
+        "6. 銀色幽靈"
+      ],
+      "description": "銀色幽靈身份核心、自由、舞台感與面對真正高手"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 503,
+      "end": 536,
+      "selector": [
+        "heading",
+        "8.2 身體性能、極速與防禦"
+      ],
+      "description": "原生輸出、幽靈舞步與機動防禦"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 537,
+      "end": 580,
+      "selector": [
+        "heading",
+        "8.3 戰鬥技藝"
+      ],
+      "description": "踢技立體身法、擒拿摔投與槍刃線體"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 581,
+      "end": 610,
+      "selector": [
+        "heading",
+        "9. 戰力尺度"
+      ],
+      "description": "對頂級自然人／S級殺手與各層級尺度"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 613,
+      "end": 664,
+      "selector": [
+        "heading",
+        "10.1 跨身分共用武裝"
+      ],
+      "description": "白夜極夜、夜影與極光"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 665,
+      "end": 810,
+      "selector": [
+        "heading",
+        "10.2 銀色幽靈裝備"
+      ],
+      "description": "銀色幽靈剪影、夢魘舞者、紫電、防護服與臨場工具"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 1022,
+      "end": 1087,
+      "selector": [
+        "heading",
+        "11. 樞紐與導航員"
+      ],
+      "description": "樞紐狀態光與導航員互動聲音"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 1088,
+      "end": 1117,
+      "selector": [
+        "heading",
+        "12. 傷勢、資源與風險"
+      ],
+      "description": "體輕外力位移、高危區與裝備散熱限制"
+    },
+    {
+      "path": "world/組織/組織_銜尾蛇_v2_0.md",
+      "start": 89,
+      "end": 117,
+      "selector": [
+        "heading",
+        "四、委託制度"
+      ],
+      "description": "契約生效、權利與義務（不違約不轉售）"
+    },
+    {
+      "path": "world/組織/組織_銜尾蛇_v2_0.md",
+      "start": 118,
+      "end": 141,
+      "selector": [
+        "heading",
+        "五、禁止與限制委託"
+      ],
+      "description": "禁止項與對S級幹部正式委託之區分"
+    },
+    {
+      "path": "world/組織/組織_銜尾蛇_v2_0.md",
+      "start": 142,
+      "end": 165,
+      "selector": [
+        "heading",
+        "六、中立規則與執行"
+      ],
+      "description": "神諭中立規則、不得利用中立區設伏與懲戒"
+    },
+    {
+      "path": "world/組織/組織_銜尾蛇_v2_0.md",
+      "start": 217,
+      "end": 243,
+      "selector": [
+        "heading",
+        "九、銀色幽靈／朔夜雪奈的特殊地位"
+      ],
+      "description": "雪奈與銜尾蛇的規則邊界"
+    },
+    {
+      "path": "world/組織/組織_銜尾蛇_v2_0.md",
+      "start": 295,
+      "end": 304,
+      "selector": [
+        "heading",
+        "5. 調酒師"
+      ],
+      "description": "神諭管理者外觀、地位與對雪奈的態度"
+    },
+    {
+      "path": "world/地點/地點_神諭.md",
+      "start": 3,
+      "end": 31,
+      "selector": [
+        "heading",
+        "神諭（新宿歌舞伎町｜銜尾蛇殺手專用酒吧）"
+      ],
+      "description": "神諭入口、裝潢、氣氛與中立定位"
+    },
+    {
+      "path": "world/世界觀_核心設定_v0.5.md",
+      "start": 39,
+      "end": 44,
+      "selector": [
+        "heading",
+        "2.1 新舊交錯的都市"
+      ],
+      "description": "新東京與新宿立體街道質地"
+    },
+    {
+      "path": "world/世界觀_核心設定_v0.5.md",
+      "start": 147,
+      "end": 156,
+      "selector": [
+        "heading",
+        "6.3 地下世界：暴力的契約市場"
+      ],
+      "description": "地下契約市場與神諭入口地位"
+    }
+  ],
+  "note": "File hashes describe actual inputs, including any uncommitted changes. Line endings normalized to LF. Semantic coverage is reviewed by a person/agent.",
+  "outputs": {
+    "context_pack_1.md": {
+      "sha256": "2066c843b9ee59fc5baa6ee57ba7fd80ff37b407de5f1a12fcdc6ab08d5abd72",
+      "bytes": 38135
+    },
+    "context_pack_2.md": {
+      "sha256": "1b8c0508f162d43a50951bfe467fb9247d607cb4b5acd5157a4cfdfbbed102f3",
+      "bytes": 33163
+    }
+  }
+}
