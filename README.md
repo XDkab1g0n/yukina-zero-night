@@ -64,14 +64,14 @@ method/
   iteration_log.md        方法學的驗證與修訂紀錄
 examples/
   README.md                   範文導覽：核心全文、專項文選、歷史研究（按需取用）
-  selected_examples.md       23組片段的編號索引（相容舊連結）
+  selected_examples.md       24組片段的編號索引（相容舊連結）
   combat.md / ghost.md        戰鬥美學、幽靈舞台感與威懾
   character.md / intimacy.md  人物選擇、衝突生成、私人生活
   school_comedy.md             校園喜劇、少女群像
   military_dark.md             軍旅群像、黑暗與黑色幽默
-  full_examples_archive.md    11篇歷史全文及對照稿
-  examples_editorial_analysis.md  歷史編輯研究
-  loop_benchmark_shinagawa.md  品川五輪競稿研究
+  classics/                   六份歷史佳作原文，獨立取用
+  editorial_notes.md          精選長期文學洞見（按需閱讀）
+  archive_index.md            退役研究與對照稿的固定歷史入口
 stories/                  定稿正文，一篇一檔；開頭列出該篇新創、不升格正典的元素
 workshop/                 連載續寫帳本與具代表性的方法學實驗紀錄（草稿、審稿、計票），不是正文或正典
 templates/character_sheet.md  新角色設定卡模板

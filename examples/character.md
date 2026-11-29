@@ -440,7 +440,7 @@
 
 ## 節錄出處
 
-底本：[歷史全文原文回收版](full_examples_archive.md)；[原始分享對話](https://chatgpt.com/share/6ad8c714-cff8-83ec-896b-d267fba67610)。
+底本：[固定歷史全文底本](https://github.com/XDkab1g0n/yukina-zero-night/blob/abc36b3bf0c97e5ff65e24dab3d53c7a34fbbb19/examples/full_examples_archive.md)；[原始分享對話](https://chatgpt.com/share/6ad8c714-cff8-83ec-896b-d267fba67610)。
 
 | 篇次 | 底本作品編號 | 原對話訊息序號 | 底本行號（含空白行） |
 |---|---|---|---|

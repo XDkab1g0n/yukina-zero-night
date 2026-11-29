@@ -1,6 +1,6 @@
 # 雪奈模範文選｜編號索引
 
-原20組文選已依閱讀用途拆至各專項檔，保留原編號、節錄、選評與來源定位；另加入21–23。此檔僅為既有連結相容與定位，不需全文讀取。請從[範文導覽](README.md)選擇。
+原20組文選已依閱讀用途拆至各專項檔，保留原編號、節錄、選評與來源定位；另加入21–24。此檔僅為既有連結相容與定位，不需全文讀取。請從[範文導覽](README.md)選擇。
 
 <a id="selection-01"></a>
 
@@ -93,5 +93,9 @@
 <a id="selection-23"></a>
 
 - **23｜[今天已經贏了](school_comedy.md#selection-23)**：有約束的競爭、主角吃癟
+
+<a id="selection-24"></a>
+
+- **24｜[物證確鑿，還有切好的白蘿蔔](intimacy.md#selection-24)**：生活習慣、彼此理解與關係推進。
 
 歷史版本的原合併文選：[0802b933](https://github.com/XDkab1g0n/yukina-zero-night/blob/0802b933f55bd5e21908f1b4284a645ed3cf1f53/examples/selected_examples.md)。
