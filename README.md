@@ -4,7 +4,7 @@
 
 ## 專案入口與維護位置
 
-- 唯一持續維護來源：[XDkab1g0n/yukina-zero-night](https://github.com/XDkab1g0n/yukina-zero-night)，正式分支 `main`，入口為根目錄 `README.md`。本分支 `writing-flow-v6-no-k` 是 Charles 指定的無常設 K 實驗；在本分支工作時固定本分支 commit，不回退讀 main 的流程。
+- 唯一持續維護來源：[XDkab1g0n/yukina-zero-night](https://github.com/XDkab1g0n/yukina-zero-night)，分支 `main`，入口為根目錄 `README.md`。
 - ChatGPT、Claude 與其他 AI 的專案來源都應指向本儲存庫根目錄；設定權責與多代理寫作流程仍依本 README。
 - `workshop/` 為公開工作紀錄，僅保留連載續寫帳本與具代表性的方法學實驗紀錄；`*_PRIVATE.*`（含競稿匿名對照表）、憑證及個人資料不得提交公開儲存庫。
 
