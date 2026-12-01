@@ -5,14 +5,16 @@
 Usage:
   python method/build_context_pack.py SPEC OUT_DIR
   python method/build_context_pack.py SPEC OUT_DIR --overwrite
+  python method/build_context_pack.py SPEC OUT_DIR --max-bytes 40000
   python method/build_context_pack.py --check OUT_DIR
 
 SPEC lines (paths relative to repository root):
   current_canon.md|1|40|description
   current_canon.md|heading|exact heading text without hashes|description
 Numeric end beyond EOF is clamped for legacy specs. Heading matches must be
-unique. Each output is <= 40,000 UTF-8 bytes including all metadata. Oversized
-sections split at line boundaries; an oversized single line raises an error.
+unique. By default all excerpts are written to one file without a size limit.
+With --max-bytes, each output is capped in UTF-8 bytes including all metadata;
+oversized sections split at line boundaries, and oversized lines raise an error.
 """
 
 import argparse
@@ -23,7 +25,6 @@ import re
 import subprocess
 import sys
 
-MAX_BYTES = 40_000
 ROOT = Path(__file__).resolve().parents[1]
 HEADER = ("# 設定原文摘錄\n\n"
           "> 摘錄不代表全部設定；含義以主管原檔與適用時期為準。\n"
@@ -83,7 +84,9 @@ def git_commit(root):
     return result.stdout.strip() if result.returncode == 0 else None
 
 
-def build(spec_path, root=ROOT, max_bytes=MAX_BYTES):
+def build(spec_path, root=ROOT, max_bytes=None):
+    if max_bytes is not None and max_bytes <= 0:
+        raise ValueError("max_bytes must be positive")
     root = Path(root).resolve()
     raw_spec = Path(spec_path).read_bytes()
     commit = git_commit(root)
@@ -114,6 +117,9 @@ def build(spec_path, root=ROOT, max_bytes=MAX_BYTES):
                      f"Source HEAD: {commit or 'unavailable'}; file SHA-256: {digest}\n\n")
             return label + "".join(lines[a-1:b]) + "\n"
 
+        if max_bytes is None:
+            pieces.append(block(start, stop))
+            continue
         a = start
         while a <= stop:
             b = a
@@ -127,7 +133,7 @@ def build(spec_path, root=ROOT, max_bytes=MAX_BYTES):
         raise ValueError("SPEC contains no excerpts")
     parts, current = [], HEADER
     for piece in pieces:
-        if len((current + piece).encode("utf-8")) > max_bytes:
+        if max_bytes is not None and len((current + piece).encode("utf-8")) > max_bytes:
             parts.append(current)
             current = HEADER
         current += piece
@@ -135,12 +141,12 @@ def build(spec_path, root=ROOT, max_bytes=MAX_BYTES):
         parts.append(current)
     manifest = {"format": 1, "source_head": commit, "spec_sha256": sha(raw_spec),
                 "spec_text": raw_spec.decode("utf-8-sig"), "sources": sources,
-                "selections": selections,
+                "selections": selections, "max_bytes": max_bytes,
                 "note": "File hashes describe actual inputs, including any uncommitted changes. Line endings normalized to LF. Semantic coverage is reviewed by a person/agent."}
     return parts, manifest
 
 
-def write_pack(spec_path, out_dir, root=ROOT, overwrite=False, max_bytes=MAX_BYTES):
+def write_pack(spec_path, out_dir, root=ROOT, overwrite=False, max_bytes=None):
     parts, manifest = build(spec_path, root, max_bytes)
     out = Path(out_dir).resolve()
     existing = list(out.glob("context_pack_*.md")) if out.exists() else []
@@ -195,16 +201,19 @@ def main():
     parser.add_argument("spec", nargs="?")
     parser.add_argument("out_dir", nargs="?")
     parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument("--max-bytes", type=int, metavar="N", help="Optional positive UTF-8 byte limit per output file (default: unlimited)")
     parser.add_argument("--check", metavar="OUT_DIR")
     args = parser.parse_args()
     try:
         if args.check:
+            if args.max_bytes is not None:
+                parser.error("--max-bytes applies only when generating a pack")
             errors = check_pack(args.check)
             print("\n".join(errors) if errors else "Sources and excerpts unchanged; semantic coverage still needs review.")
             return int(bool(errors))
         if not args.spec or not args.out_dir:
             parser.error("SPEC and OUT_DIR are required, or use --check OUT_DIR")
-        manifest = write_pack(args.spec, args.out_dir, overwrite=args.overwrite)
+        manifest = write_pack(args.spec, args.out_dir, overwrite=args.overwrite, max_bytes=args.max_bytes)
         for name, info in manifest["outputs"].items():
             print(f"{name}: {info['bytes']:,} bytes")
         return 0

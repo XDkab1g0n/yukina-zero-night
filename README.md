@@ -59,7 +59,7 @@ method/
   writer_prompt.md        初稿與修訂模板，另有按需啟用的 150 字提案模板
   reader_prompt.md        R 冷讀與編輯、Charles 讀後指定 K 查核及複查模板
   reading_protocol.md    摘錄、回查觸發、擴讀與停止條件；資料包模板
-  build_context_pack.py   依章節或行號摘錄，記錄來源雜湊，每檔不超過 4 萬 bytes
+  build_context_pack.py   依章節或行號摘錄，記錄來源雜湊，預設不限制單檔大小，可選擇分檔
   verify_prose.py         可選字面與自我重複提醒：不以句型、密度或重複判定文學合格與否
   iteration_log.md        方法學的驗證與修訂紀錄
 examples/

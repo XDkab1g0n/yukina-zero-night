@@ -40,10 +40,21 @@ class MethodToolsTest(unittest.TestCase):
         self.assertNotIn("exclude", text)
         self.assertEqual(manifest["selections"][0]["end"], 7)
 
+    def test_default_pack_has_no_size_limit(self):
+        body = "# Target\n" + "雪" * 40000 + "\n"
+        self.prepare(body)
+        manifest = pack.write_pack(self.spec, self.out, self.root)
+        self.assertEqual(len(manifest["outputs"]), 1)
+        self.assertIsNone(manifest["max_bytes"])
+        self.assertGreater((self.out / "context_pack_1.md").stat().st_size, 40000)
+        self.assertIn(body, (self.out / "context_pack_1.md").read_text(encoding="utf-8"))
+        self.assertEqual(pack.check_pack(self.out, self.root), [])
+
     def test_oversized_section_splits_and_retains_every_line(self):
         body = "# Target\n" + "".join(f"第 {i:04d} 行：" + "雪" * 40 + "\n" for i in range(1000))
         self.prepare(body)
-        manifest = pack.write_pack(self.spec, self.out, self.root)
+        manifest = pack.write_pack(self.spec, self.out, self.root, max_bytes=40000)
+        self.assertEqual(manifest["max_bytes"], 40000)
         self.assertGreater(len(manifest["outputs"]), 1)
         text = "".join((self.out / name).read_text(encoding="utf-8") for name in manifest["outputs"])
         for line in body.splitlines():
@@ -82,7 +93,7 @@ class MethodToolsTest(unittest.TestCase):
     def test_single_line_too_large_and_existing_output_fail_safely(self):
         self.prepare("# Target\n" + "雪" * 14000)
         with self.assertRaises(ValueError):
-            pack.write_pack(self.spec, self.out, self.root)
+            pack.write_pack(self.spec, self.out, self.root, max_bytes=40000)
         self.assertFalse(self.out.exists())
         self.prepare("# Target\nokay\n")
         pack.write_pack(self.spec, self.out, self.root)
@@ -90,6 +101,24 @@ class MethodToolsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             pack.write_pack(self.spec, self.out, self.root)
         self.assertEqual(before, (self.out / "context_pack_1.md").read_bytes())
+
+    def test_cli_limit_and_invalid_values(self):
+        self.prepare("# Target\n" + "line\n" * 1000)
+        script = self.root / "method" / "build_context_pack.py"
+        script.parent.mkdir()
+        script.write_bytes((HERE / "build_context_pack.py").read_bytes())
+        for limit in ("0", "-1"):
+            result = subprocess.run([sys.executable, str(script), str(self.spec), str(self.out), "--max-bytes", limit], capture_output=True)
+            self.assertEqual(result.returncode, 2)
+            self.assertFalse(self.out.exists())
+        result = subprocess.run([sys.executable, str(script), str(self.spec), str(self.out), "--max-bytes", "1000"], capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertGreater(len(list(self.out.glob("context_pack_*.md"))), 1)
+        self.assertTrue(all(p.stat().st_size <= 1000 for p in self.out.glob("context_pack_*.md")))
+        result = subprocess.run([sys.executable, str(script), str(self.spec), str(self.out), "--overwrite"], capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(len(list(self.out.glob("context_pack_*.md"))), 1)
+        self.assertEqual(pack.check_pack(self.out, self.root), [])
 
     def test_regeneration_removes_only_stale_numbered_packs(self):
         self.prepare("# Target\n" + "line\n" * 1000)

@@ -66,7 +66,7 @@
 {影響大綱的疑問先解；普通創作空間不列為阻塞}
 ```
 
-`build_context_pack.py` 協助帶來源摘錄與分檔，不判斷涵蓋是否足夠。每檔 40,000 bytes 是讀取技術界線，不是寫手必讀量或文學規範。
+`build_context_pack.py` 協助帶來源摘錄，不判斷涵蓋是否足夠。預設產生單一摘錄檔，不限制大小；若執行環境確有單次讀取限制，才用 `--max-bytes N` 指定每檔 UTF-8 bytes 上限。這是相容性選項，不是寫手必讀量或文學規範。
 
 ## 摘錄工具用法（給資料整理者）
 
@@ -74,7 +74,8 @@
 
 ```text
 python method/build_context_pack.py workshop/<工作夾>/pack_spec.txt workshop/<工作夾>
+python method/build_context_pack.py workshop/<工作夾>/pack_spec.txt workshop/<工作夾> --max-bytes 40000
 python method/build_context_pack.py --check workshop/<工作夾>
 ```
 
-第一次產生會記錄實際來源雜湊、原文行號、標題與 HEAD，未提交變更以雜湊辨識；既有輸出不直接覆蓋，確認要重建才加 `--overwrite`。沿用前跑 `--check` 驗證來源與摘錄未變；這不驗證語意完整，也不替已修改的規格檔重新選材。標題改名或重複會報錯，超長小節按行分檔，單行超出讀取上限則報錯，請人工分次讀取原文。
+第一次產生會記錄實際來源雜湊、原文行號、標題與 HEAD，未提交變更以雜湊辨識；既有輸出不直接覆蓋，確認要重建才加 `--overwrite`。沿用前跑 `--check` 驗證來源與摘錄未變；這不驗證語意完整，也不替已修改的規格檔重新選材。標題改名或重複會報錯。指定 `--max-bytes` 時，超長小節按行分檔，單行超出指定上限則報錯；可提高上限或改用按需分段閱讀。未指定時不分檔。
