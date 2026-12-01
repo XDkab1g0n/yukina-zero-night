@@ -1,6 +1,6 @@
 # 雪奈模範文選｜編號索引
 
-原20組文選已依閱讀用途拆至各專項檔，保留原編號、節錄、選評與來源定位；另加入21–24。此檔僅為既有連結相容與定位，不需全文讀取。請從[範文導覽](README.md)選擇。
+原20組文選已依閱讀用途拆至各專項檔，保留原編號、節錄、選評與來源定位；另加入21–29。此檔僅為既有連結相容與定位，不需全文讀取。請從[範文導覽](README.md)選擇。
 
 <a id="selection-01"></a>
 
@@ -97,5 +97,25 @@
 <a id="selection-24"></a>
 
 - **24｜[物證確鑿，還有切好的白蘿蔔](intimacy.md#selection-24)**：生活習慣、彼此理解與關係推進。
+
+<a id="selection-25"></a>
+
+- **25｜[晚上好。節哀順變。](ghost.md#selection-25)**：以普通禮貌、私人的玩笑與旁人行動同時呈現威懾
+
+<a id="selection-26"></a>
+
+- **26｜[你擋到我的風了](ghost.md#selection-26)**：小欲望驅動動作，職業邊界與暴力控制
+
+<a id="selection-27"></a>
+
+- **27｜[千景想買的是五分鐘](character.md#selection-27)**：少女看戲、職業信用與商業威懾
+
+<a id="selection-28"></a>
+
+- **28｜[具有發展潛力的百分之七](ghost.md#selection-28)**：由旁人的利益與報價展現身價，少女興趣改變談判
+
+<a id="selection-29"></a>
+
+- **29｜[把敵人踹飛之後還得接住](ghost.md#selection-29)**：玩心、強大與在乎的玩具共同推動攻防
 
 歷史版本的原合併文選：[0802b933](https://github.com/XDkab1g0n/yukina-zero-night/blob/0802b933f55bd5e21908f1b4284a645ed3cf1f53/examples/selected_examples.md)。

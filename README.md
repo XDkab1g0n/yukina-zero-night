@@ -65,7 +65,7 @@ method/
   iteration_log.md        方法學的驗證與修訂紀錄
 examples/
   README.md                   範文導覽：核心全文、專項文選、歷史研究（按需取用）
-  selected_examples.md       24組片段的編號索引（相容舊連結）
+  selected_examples.md       29組片段的編號索引（相容舊連結）
   combat.md / ghost.md        戰鬥美學、幽靈舞台感與威懾
   character.md / intimacy.md  人物選擇、衝突生成、私人生活
   school_comedy.md             校園喜劇、少女群像
