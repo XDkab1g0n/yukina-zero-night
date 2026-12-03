@@ -1,0 +1,31 @@
+world/角色/角色_弁慶.md|heading|弁慶｜重裝機械紳士|弁慶完整角色設定（外觀、禮儀、紅茶、維護、人工心智、武裝、與雪奈關係、聲線）
+world/組織/組織_八咫烏_v2_0.md|heading|核心原則|八咫烏公共安全優先、最小必要投入、現場專業優先與復盤
+world/組織/組織_八咫烏_v2_0.md|heading|三、指揮鏈與權限|神代椿、金剛與任務執行者的現場權限
+world/組織/組織_八咫烏_v2_0.md|heading|四、勤務範圍與編成|零夜與弁慶的編成邏輯
+world/組織/組織_八咫烏_v2_0.md|heading|五、法律地位與善後制度|現場接管權限與民間損害賠償善後
+world/組織/組織_八咫烏_v2_0.md|heading|代號與資訊隔離|八咫烏普通隊員對零夜／銀色幽靈的知情邊界
+world/組織/組織_八咫烏_v2_0.md|heading|十、組織文化|鴉巢日常文化與弁慶記錄偏好
+world/地點/地點_鴉巢.md|heading|鴉巢（防衛省地下150公尺｜八咫烏專屬據點「黑盒」）|鴉巢中央大廳、弁慶開放式維護站、零夜角落與裝備維護間
+world/雪奈/雪奈_八咫烏早期與零夜命名.md|heading|3. 00與八咫烏前輩|雪奈與弁慶早期的維護互動與信任
+world/雪奈/雪奈_八咫烏早期與零夜命名.md|heading|8. 知情、稱呼及相處|弁慶等普通隊員的知情邊界
+world/角色/角色_神代椿.md|heading|能力|神代椿聯絡與善後職責
+world/角色/角色_神代椿.md|heading|性格、工作與生活|神代椿語氣與風格（若簡短透過通訊出場）
+current_canon.md|heading|1.1 身分|雪奈基本身分與體格（149cm/38kg）
+current_canon.md|heading|2.1 整體印象|嬌小體格與爆發力反差
+current_canon.md|heading|2.2 臉與表情|五官、淡紫眼眸、小虎牙與表情切換
+current_canon.md|heading|2.3 銀髮與高雙馬尾|高速動態視覺
+current_canon.md|heading|3.1 底色|對裝備技術的自律、好奇與脾氣
+current_canon.md|heading|3.3 慵懶與毒舌|觀察力與嫌棄吐槽
+current_canon.md|heading|3.4 關心|關心先於言語、先做完再嘴硬
+current_canon.md|heading|4.1 基本聲音|自然聲線與對話節奏
+current_canon.md|heading|7. 零夜|零夜身分核心、全局感、統合隊友、即興與本人語氣
+current_canon.md|heading|8.1 定位與全領域能力|雪奈對裝備機械與全領域技術的能力邊界
+current_canon.md|heading|8.2 身體性能、極速與防禦|幽靈舞步、輕盈體格與血肉限制
+current_canon.md|heading|8.3 戰鬥技藝|踢技立體身法、擒拿摔投、槍刃線體
+current_canon.md|heading|10.1 跨身分共用武裝|白夜極夜、夜影與極光
+current_canon.md|heading|10.3 零夜裝備|橘燄、白霰、黑色高領作戰服、黑曜、白色戰術短褲、零點、幻影、鳴神、鎮魂與受損指稱
+current_canon.md|heading|11. 樞紐與導航員|樞紐電漿橙脈動與導航員權限
+current_canon.md|heading|12. 傷勢、資源與風險|體輕外力位移、高危區、裝備熱與保護責任限制
+world/世界觀_核心設定_v0.5.md|heading|2.1 新舊交錯的都市|新東京新舊共存的工業與街區質地
+world/世界觀_核心設定_v0.5.md|heading|3.3 能源與基礎設施|企業控制與基礎設施背景
+world/世界觀_核心設定_v0.5.md|heading|5｜人工智慧、仿生人與人工生命|人工生命的記憶、身體維修與自我認知

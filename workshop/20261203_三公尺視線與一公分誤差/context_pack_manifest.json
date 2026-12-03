@@ -1,0 +1,343 @@
+{
+  "format": 1,
+  "source_head": "44391ffda50ba507592a05a2cd62dc8be9d46946",
+  "spec_sha256": "2b837313b38a804b41b446cc8bc8db32656f3755f180340051df57a7874dac12",
+  "spec_text": "world/角色/角色_弁慶.md|heading|弁慶｜重裝機械紳士|弁慶完整角色設定（外觀、禮儀、紅茶、維護、人工心智、武裝、與雪奈關係、聲線）\nworld/組織/組織_八咫烏_v2_0.md|heading|核心原則|八咫烏公共安全優先、最小必要投入、現場專業優先與復盤\nworld/組織/組織_八咫烏_v2_0.md|heading|三、指揮鏈與權限|神代椿、金剛與任務執行者的現場權限\nworld/組織/組織_八咫烏_v2_0.md|heading|四、勤務範圍與編成|零夜與弁慶的編成邏輯\nworld/組織/組織_八咫烏_v2_0.md|heading|五、法律地位與善後制度|現場接管權限與民間損害賠償善後\nworld/組織/組織_八咫烏_v2_0.md|heading|代號與資訊隔離|八咫烏普通隊員對零夜／銀色幽靈的知情邊界\nworld/組織/組織_八咫烏_v2_0.md|heading|十、組織文化|鴉巢日常文化與弁慶記錄偏好\nworld/地點/地點_鴉巢.md|heading|鴉巢（防衛省地下150公尺｜八咫烏專屬據點「黑盒」）|鴉巢中央大廳、弁慶開放式維護站、零夜角落與裝備維護間\nworld/雪奈/雪奈_八咫烏早期與零夜命名.md|heading|3. 00與八咫烏前輩|雪奈與弁慶早期的維護互動與信任\nworld/雪奈/雪奈_八咫烏早期與零夜命名.md|heading|8. 知情、稱呼及相處|弁慶等普通隊員的知情邊界\nworld/角色/角色_神代椿.md|heading|能力|神代椿聯絡與善後職責\nworld/角色/角色_神代椿.md|heading|性格、工作與生活|神代椿語氣與風格（若簡短透過通訊出場）\ncurrent_canon.md|heading|1.1 身分|雪奈基本身分與體格（149cm/38kg）\ncurrent_canon.md|heading|2.1 整體印象|嬌小體格與爆發力反差\ncurrent_canon.md|heading|2.2 臉與表情|五官、淡紫眼眸、小虎牙與表情切換\ncurrent_canon.md|heading|2.3 銀髮與高雙馬尾|高速動態視覺\ncurrent_canon.md|heading|3.1 底色|對裝備技術的自律、好奇與脾氣\ncurrent_canon.md|heading|3.3 慵懶與毒舌|觀察力與嫌棄吐槽\ncurrent_canon.md|heading|3.4 關心|關心先於言語、先做完再嘴硬\ncurrent_canon.md|heading|4.1 基本聲音|自然聲線與對話節奏\ncurrent_canon.md|heading|7. 零夜|零夜身分核心、全局感、統合隊友、即興與本人語氣\ncurrent_canon.md|heading|8.1 定位與全領域能力|雪奈對裝備機械與全領域技術的能力邊界\ncurrent_canon.md|heading|8.2 身體性能、極速與防禦|幽靈舞步、輕盈體格與血肉限制\ncurrent_canon.md|heading|8.3 戰鬥技藝|踢技立體身法、擒拿摔投、槍刃線體\ncurrent_canon.md|heading|10.1 跨身分共用武裝|白夜極夜、夜影與極光\ncurrent_canon.md|heading|10.3 零夜裝備|橘燄、白霰、黑色高領作戰服、黑曜、白色戰術短褲、零點、幻影、鳴神、鎮魂與受損指稱\ncurrent_canon.md|heading|11. 樞紐與導航員|樞紐電漿橙脈動與導航員權限\ncurrent_canon.md|heading|12. 傷勢、資源與風險|體輕外力位移、高危區、裝備熱與保護責任限制\nworld/世界觀_核心設定_v0.5.md|heading|2.1 新舊交錯的都市|新東京新舊共存的工業與街區質地\nworld/世界觀_核心設定_v0.5.md|heading|3.3 能源與基礎設施|企業控制與基礎設施背景\nworld/世界觀_核心設定_v0.5.md|heading|5｜人工智慧、仿生人與人工生命|人工生命的記憶、身體維修與自我認知\n",
+  "sources": {
+    "world/角色/角色_弁慶.md": "d872d45b6a5cbe1f3a1621494eeca7f4fbade8e096fc334cad0e7a924e4f74a5",
+    "world/組織/組織_八咫烏_v2_0.md": "8f2d6de7326796a9d43cf1d19ecbefab5f225b30bb3495c4fd32cdda37671cc5",
+    "world/地點/地點_鴉巢.md": "f7a3370fedf5485bcddf3d6afc157e132ac31ebda62840f9fa7c229073e553cd",
+    "world/雪奈/雪奈_八咫烏早期與零夜命名.md": "98f6272ae98dd0214f12d9e07762997f638d26d1ee6f833340884426a77cb411",
+    "world/角色/角色_神代椿.md": "2e6f92353e1586c25f6b6a8c9ae19de284088460772f9fce182ec4851c209e7a",
+    "current_canon.md": "264daf4eb74248fda9e7e05b426ddf1a80fe96196ace90352d2b60a9a9487789",
+    "world/世界觀_核心設定_v0.5.md": "bb157c31201cd1140e3fc368e0499394ed02fa8b13b62576daae41a8e1eddc3b"
+  },
+  "selections": [
+    {
+      "path": "world/角色/角色_弁慶.md",
+      "start": 1,
+      "end": 109,
+      "selector": [
+        "heading",
+        "弁慶｜重裝機械紳士"
+      ],
+      "description": "弁慶完整角色設定（外觀、禮儀、紅茶、維護、人工心智、武裝、與雪奈關係、聲線）"
+    },
+    {
+      "path": "world/組織/組織_八咫烏_v2_0.md",
+      "start": 22,
+      "end": 31,
+      "selector": [
+        "heading",
+        "核心原則"
+      ],
+      "description": "八咫烏公共安全優先、最小必要投入、現場專業優先與復盤"
+    },
+    {
+      "path": "world/組織/組織_八咫烏_v2_0.md",
+      "start": 53,
+      "end": 85,
+      "selector": [
+        "heading",
+        "三、指揮鏈與權限"
+      ],
+      "description": "神代椿、金剛與任務執行者的現場權限"
+    },
+    {
+      "path": "world/組織/組織_八咫烏_v2_0.md",
+      "start": 86,
+      "end": 109,
+      "selector": [
+        "heading",
+        "四、勤務範圍與編成"
+      ],
+      "description": "零夜與弁慶的編成邏輯"
+    },
+    {
+      "path": "world/組織/組織_八咫烏_v2_0.md",
+      "start": 110,
+      "end": 129,
+      "selector": [
+        "heading",
+        "五、法律地位與善後制度"
+      ],
+      "description": "現場接管權限與民間損害賠償善後"
+    },
+    {
+      "path": "world/組織/組織_八咫烏_v2_0.md",
+      "start": 189,
+      "end": 198,
+      "selector": [
+        "heading",
+        "代號與資訊隔離"
+      ],
+      "description": "八咫烏普通隊員對零夜／銀色幽靈的知情邊界"
+    },
+    {
+      "path": "world/組織/組織_八咫烏_v2_0.md",
+      "start": 305,
+      "end": 311,
+      "selector": [
+        "heading",
+        "十、組織文化"
+      ],
+      "description": "鴉巢日常文化與弁慶記錄偏好"
+    },
+    {
+      "path": "world/地點/地點_鴉巢.md",
+      "start": 1,
+      "end": 48,
+      "selector": [
+        "heading",
+        "鴉巢（防衛省地下150公尺｜八咫烏專屬據點「黑盒」）"
+      ],
+      "description": "鴉巢中央大廳、弁慶開放式維護站、零夜角落與裝備維護間"
+    },
+    {
+      "path": "world/雪奈/雪奈_八咫烏早期與零夜命名.md",
+      "start": 37,
+      "end": 42,
+      "selector": [
+        "heading",
+        "3. 00與八咫烏前輩"
+      ],
+      "description": "雪奈與弁慶早期的維護互動與信任"
+    },
+    {
+      "path": "world/雪奈/雪奈_八咫烏早期與零夜命名.md",
+      "start": 81,
+      "end": 95,
+      "selector": [
+        "heading",
+        "8. 知情、稱呼及相處"
+      ],
+      "description": "弁慶等普通隊員的知情邊界"
+    },
+    {
+      "path": "world/角色/角色_神代椿.md",
+      "start": 14,
+      "end": 21,
+      "selector": [
+        "heading",
+        "能力"
+      ],
+      "description": "神代椿聯絡與善後職責"
+    },
+    {
+      "path": "world/角色/角色_神代椿.md",
+      "start": 30,
+      "end": 37,
+      "selector": [
+        "heading",
+        "性格、工作與生活"
+      ],
+      "description": "神代椿語氣與風格（若簡短透過通訊出場）"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 36,
+      "end": 51,
+      "selector": [
+        "heading",
+        "1.1 身分"
+      ],
+      "description": "雪奈基本身分與體格（149cm/38kg）"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 88,
+      "end": 108,
+      "selector": [
+        "heading",
+        "2.1 整體印象"
+      ],
+      "description": "嬌小體格與爆發力反差"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 109,
+      "end": 140,
+      "selector": [
+        "heading",
+        "2.2 臉與表情"
+      ],
+      "description": "五官、淡紫眼眸、小虎牙與表情切換"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 141,
+      "end": 172,
+      "selector": [
+        "heading",
+        "2.3 銀髮與高雙馬尾"
+      ],
+      "description": "高速動態視覺"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 223,
+      "end": 238,
+      "selector": [
+        "heading",
+        "3.1 底色"
+      ],
+      "description": "對裝備技術的自律、好奇與脾氣"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 253,
+      "end": 268,
+      "selector": [
+        "heading",
+        "3.3 慵懶與毒舌"
+      ],
+      "description": "觀察力與嫌棄吐槽"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 269,
+      "end": 282,
+      "selector": [
+        "heading",
+        "3.4 關心"
+      ],
+      "description": "關心先於言語、先做完再嘴硬"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 297,
+      "end": 304,
+      "selector": [
+        "heading",
+        "4.1 基本聲音"
+      ],
+      "description": "自然聲線與對話節奏"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 413,
+      "end": 482,
+      "selector": [
+        "heading",
+        "7. 零夜"
+      ],
+      "description": "零夜身分核心、全局感、統合隊友、即興與本人語氣"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 485,
+      "end": 508,
+      "selector": [
+        "heading",
+        "8.1 定位與全領域能力"
+      ],
+      "description": "雪奈對裝備機械與全領域技術的能力邊界"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 509,
+      "end": 542,
+      "selector": [
+        "heading",
+        "8.2 身體性能、極速與防禦"
+      ],
+      "description": "幽靈舞步、輕盈體格與血肉限制"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 543,
+      "end": 585,
+      "selector": [
+        "heading",
+        "8.3 戰鬥技藝"
+      ],
+      "description": "踢技立體身法、擒拿摔投、槍刃線體"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 622,
+      "end": 673,
+      "selector": [
+        "heading",
+        "10.1 跨身分共用武裝"
+      ],
+      "description": "白夜極夜、夜影與極光"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 827,
+      "end": 1035,
+      "selector": [
+        "heading",
+        "10.3 零夜裝備"
+      ],
+      "description": "橘燄、白霰、黑色高領作戰服、黑曜、白色戰術短褲、零點、幻影、鳴神、鎮魂與受損指稱"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 1036,
+      "end": 1100,
+      "selector": [
+        "heading",
+        "11. 樞紐與導航員"
+      ],
+      "description": "樞紐電漿橙脈動與導航員權限"
+    },
+    {
+      "path": "current_canon.md",
+      "start": 1101,
+      "end": 1130,
+      "selector": [
+        "heading",
+        "12. 傷勢、資源與風險"
+      ],
+      "description": "體輕外力位移、高危區、裝備熱與保護責任限制"
+    },
+    {
+      "path": "world/世界觀_核心設定_v0.5.md",
+      "start": 39,
+      "end": 44,
+      "selector": [
+        "heading",
+        "2.1 新舊交錯的都市"
+      ],
+      "description": "新東京新舊共存的工業與街區質地"
+    },
+    {
+      "path": "world/世界觀_核心設定_v0.5.md",
+      "start": 77,
+      "end": 82,
+      "selector": [
+        "heading",
+        "3.3 能源與基礎設施"
+      ],
+      "description": "企業控制與基礎設施背景"
+    },
+    {
+      "path": "world/世界觀_核心設定_v0.5.md",
+      "start": 129,
+      "end": 138,
+      "selector": [
+        "heading",
+        "5｜人工智慧、仿生人與人工生命"
+      ],
+      "description": "人工生命的記憶、身體維修與自我認知"
+    }
+  ],
+  "max_bytes": 40000,
+  "note": "File hashes describe actual inputs, including any uncommitted changes. Line endings normalized to LF. Semantic coverage is reviewed by a person/agent.",
+  "outputs": {
+    "context_pack_1.md": {
+      "sha256": "6f7dfad0be7e76969bb791f88661b4a01589b1414ebae555219ee74b0d8aef76",
+      "bytes": 39741
+    },
+    "context_pack_2.md": {
+      "sha256": "3b04bb738d7e0df86238c32cc7f4a1ca762f50d0500402408c8ec20141d7d494",
+      "bytes": 36783
+    },
+    "context_pack_3.md": {
+      "sha256": "f2656763012b79294dadbb7225dcf3d30b36b0b96ade6cd434acedade526a4c6",
+      "bytes": 9838
+    }
+  }
+}
