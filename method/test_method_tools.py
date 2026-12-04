@@ -172,5 +172,28 @@ class MethodToolsTest(unittest.TestCase):
         self.assertNotIn("基準儀展櫃", output.getvalue())
         self.assertNotIn("推開了窗戶", output.getvalue())
 
+    def test_git_dirty_source_flagged_and_no_stale_header(self):
+        subprocess.run(["git", "-C", str(self.root), "init", "-q"], check=True)
+        subprocess.run(["git", "-C", str(self.root), "config", "user.email", "test@example.com"], check=True)
+        subprocess.run(["git", "-C", str(self.root), "config", "user.name", "Test"], check=True)
+        self.prepare("# Target\nclean\n")
+        subprocess.run(["git", "-C", str(self.root), "add", "source.md"], check=True)
+        subprocess.run(["git", "-C", str(self.root), "commit", "-q", "-m", "init"], check=True)
+        parts, manifest = pack.build(self.spec, self.root)
+        self.assertEqual(manifest["dirty_sources"], [])
+        self.assertNotIn("context_brief", "".join(parts))
+        self.assertNotIn("dirty working tree", "".join(parts))
+        self.source.write_text("# Target\nmodified\n", encoding="utf-8")
+        parts, manifest = pack.build(self.spec, self.root)
+        self.assertEqual(manifest["dirty_sources"], ["source.md"])
+        self.assertIn("dirty working tree", "".join(parts))
+
+    def test_prose_has_no_fixed_appearance_label_quotas(self):
+        self.source.write_text("雙馬尾晃了五次，絕對領域不是配額項目，雙馬尾雙馬尾雙馬尾雙馬尾。\n", encoding="utf-8")
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            self.assertEqual(prose.analyze(str(self.source)), 0)
+        self.assertNotIn("標籤「", output.getvalue())
+
 if __name__ == "__main__":
     unittest.main()

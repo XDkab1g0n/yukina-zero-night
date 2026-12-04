@@ -38,14 +38,7 @@ SIMPLIFIED = set("们这说时来对为过还没让发现开关门间问么个�
 # 4. 比喻詞：同一段兩個以上，或全文密度偏高
 SIMILE = re.compile(r"宛如|如同|彷彿|仿佛|好似|猶如|恍如")
 
-# 5. 標籤複讀（雪奈常被反覆貼的外觀與數值標籤；每 3,000 字超過門檻就提醒）
-LABELS = {
-    "月光銀": 2, "淡紫": 2, "小虎牙": 1, "呆毛": 1, "雙馬尾": 4, "異色": 1,
-    "三十八公斤": 1, "38公斤": 1, "38kg": 1, "149公分": 1, "149cm": 1,
-    "腰肢": 1, "絕對領域": 0, "長睫毛": 1, "纖細": 3, "嬌小": 2,
-}
-
-# 6. 宣讀強度與廉價驚訝
+# 5. 宣讀強度與廉價驚訝
 AWE = ["怪物", "不可名狀", "瞳孔驟縮", "瞳孔猛地收縮", "瞳孔收縮", "神明般",
        "難以置信", "魂飛魄散", "呆若木雞", "倒吸一口涼氣", "驚心動魄", "華麗絕倫", "令人窒息"]
 
@@ -160,7 +153,6 @@ def analyze(path: str) -> int:
     lines = body_lines(text)
     body = "\n".join(l for _, l in lines)
     han = len(HAN.findall(body))
-    per3k = max(han / 3000, 1e-9)
 
     warn = []
 
@@ -183,13 +175,6 @@ def analyze(path: str) -> int:
             warn.append(f"第 {no} 行 同一段 {len(hits)} 個比喻詞（{'、'.join(hits)}）")
     if han and total_sim / (han / 1000) > 1.0:
         warn.append(f"全文比喻詞 {total_sim} 個，約每千字 {total_sim / (han / 1000):.1f} 個（僅供定位，依本篇風格判斷）")
-
-    # 標籤複讀
-    for lab, limit in LABELS.items():
-        n = body.count(lab)
-        if n > limit * per3k and n > limit:
-            where = [str(no) for no, l in lines if lab in l][:6]
-            warn.append(f"標籤「{lab}」出現 {n} 次（約每 3,000 字 {n / per3k:.1f} 次）：第 {'、'.join(where)} 行")
 
     # 宣讀強度、總結旁白、講義腔
     for group, words, only_narration in (("宣讀強度", AWE, False), ("總結旁白", SUMMARY, True), ("講義腔", JARGON, True)):

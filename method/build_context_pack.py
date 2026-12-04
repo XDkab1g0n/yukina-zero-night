@@ -28,7 +28,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 HEADER = ("# 設定原文摘錄\n\n"
           "> 摘錄不代表全部設定；含義以主管原檔與適用時期為準。\n"
-          "> 按 context_brief 的回查路線補讀；能回答問題就停。\n\n")
+          "> 按本篇回查路線補讀主管原檔；能回答問題就停。\n\n")
 
 
 def sha(data):
@@ -84,13 +84,19 @@ def git_commit(root):
     return result.stdout.strip() if result.returncode == 0 else None
 
 
+def is_git_dirty(root, rel_path):
+    result = subprocess.run(["git", "-C", str(root), "status", "--porcelain", "--", rel_path],
+                            capture_output=True, text=True, check=False)
+    return result.returncode == 0 and bool(result.stdout.strip())
+
+
 def build(spec_path, root=ROOT, max_bytes=None):
     if max_bytes is not None and max_bytes <= 0:
         raise ValueError("max_bytes must be positive")
     root = Path(root).resolve()
     raw_spec = Path(spec_path).read_bytes()
     commit = git_commit(root)
-    pieces, selections, sources = [], [], {}
+    pieces, selections, sources, dirty_sources = [], [], {}, set()
     for no, raw in enumerate(raw_spec.decode("utf-8-sig").splitlines(), 1):
         if not raw.strip() or raw.lstrip().startswith("#"):
             continue
@@ -106,15 +112,19 @@ def build(spec_path, root=ROOT, max_bytes=None):
         start, stop = selected_range(lines, kind, end)
         digest = sha(data)
         sources[name] = digest
+        dirty = bool(commit and is_git_dirty(root, name))
+        if dirty:
+            dirty_sources.add(name)
         selections.append({"path": name, "start": start, "end": stop,
                            "selector": [kind, end], "description": desc})
         hs = [title for n, _, title in headings(lines) if n <= start]
         title = hs[-1] if hs else "file start"
+        head_tag = f"{commit} (dirty working tree)" if dirty else (commit or "unavailable")
 
         def block(a, b):
             label = (f"---\n\n## {name} | L{a}–L{b} | {desc}\n"
                      f"Source heading: {title}\n"
-                     f"Source HEAD: {commit or 'unavailable'}; file SHA-256: {digest}\n\n")
+                     f"Source HEAD: {head_tag}; file SHA-256: {digest}\n\n")
             return label + "".join(lines[a-1:b]) + "\n"
 
         if max_bytes is None:
@@ -139,10 +149,10 @@ def build(spec_path, root=ROOT, max_bytes=None):
         current += piece
     if current != HEADER:
         parts.append(current)
-    manifest = {"format": 1, "source_head": commit, "spec_sha256": sha(raw_spec),
-                "spec_text": raw_spec.decode("utf-8-sig"), "sources": sources,
-                "selections": selections, "max_bytes": max_bytes,
-                "note": "File hashes describe actual inputs, including any uncommitted changes. Line endings normalized to LF. Semantic coverage is reviewed by a person/agent."}
+    manifest = {"format": 1, "source_head": commit, "dirty_sources": sorted(dirty_sources),
+                "spec_sha256": sha(raw_spec), "spec_text": raw_spec.decode("utf-8-sig"),
+                "sources": sources, "selections": selections, "max_bytes": max_bytes,
+                "note": "File hashes describe actual inputs; dirty_sources flags uncommitted files. Line endings normalized to LF. Semantic coverage is reviewed by a person/agent."}
     return parts, manifest
 
 
