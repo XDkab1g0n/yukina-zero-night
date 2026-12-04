@@ -24,7 +24,7 @@
 | 主控新作／續寫 | `method/LOOP.md`；備料按 `method/reading_protocol.md` |
 | 單視窗完整創作 | `method/SWMT.md` 分輪；共同權責依 LOOP |
 | 明確指定多代理／輕量小品／單輪交稿 | 依 LOOP 分流 |
-| P 探索 | `method/prompts/propose.md`、需求、人物背景、`method/idea_log.md` 首 14 行（近五作與保留題目） |
+| P 探索 | `method/prompts/propose.md`、需求、人物背景、`method/idea_log.md` 表頭及前五筆（目前首 14 行，含保留題目） |
 | W 初稿／修訂／提案 | `method/prompts/write.md`／`revise.md`／`pitch.md` 中當輪一份，加任務資料 |
 | R1／R2／複查 | `method/prompts/read.md`／`edit.md`／`recheck.md` 中當輪一份；依 LOOP 隔離資料 |
 | K 設定查核 | `method/prompts/canon_check.md`；僅使用者讀過正文並要求核對設定時啟用 |
