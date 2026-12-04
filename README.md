@@ -6,7 +6,7 @@
 
 - 唯一持續維護來源：[XDkab1g0n/yukina-zero-night](https://github.com/XDkab1g0n/yukina-zero-night)，分支 `main`，入口為根目錄 `README.md`。
 - ChatGPT、Claude 與其他 AI 的專案來源都應指向本儲存庫根目錄；設定權責與寫作流程仍依本 README。
-- `workshop/` 為公開工作紀錄，保留連載續寫帳本、Charles 指定保留的未定稿連載原文與具代表性的方法學實驗紀錄；`*_PRIVATE.*`（含競稿匿名對照表）、憑證及個人資料不得提交公開儲存庫。
+- `workshop/` 為預設公開工作區，草稿、資料包、審稿、裁決、續寫帳本與其他創作交接產物可直接保存，無須另行取得公開許可；`*_PRIVATE.*`（含競稿匿名對照表）、憑證及個人資料不得提交公開儲存庫。
 
 ## 誰說了算
 
@@ -78,7 +78,7 @@ examples/
   editorial_notes.md          精選長期文學洞見（按需閱讀）
   archive_index.md            退役研究與對照稿的固定歷史入口
 stories/                  定稿正文，一篇一檔；開頭列出該篇新創、不升格正典的元素
-workshop/                 連載續寫帳本、指定保留的未定稿連載原文及方法學實驗紀錄；不作為已定稿正文或正典
+workshop/                 公開創作工作區：草稿、資料包、審稿、裁決、帳本與實驗紀錄；不作為已定稿正文或正典
 templates/character_sheet.md  新角色設定卡模板
 ```
 
