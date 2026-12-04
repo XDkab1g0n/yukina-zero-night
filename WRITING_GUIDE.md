@@ -1,6 +1,6 @@
 # 雪奈寫作指南
 
-**v3.3｜2026-12-04**。這份短指南提供寫作方向，不替代人物正典。取用設定看 `method/reading_protocol.md`，分工看 `method/LOOP.md`；寫手的起步任務已濃縮在 `method/writer_prompt.md`，需要技法時再來讀。
+**v3.3｜2026-12-04**。這份短指南提供寫作方向，不替代人物正典。取用設定看 `method/reading_protocol.md`，分工看 `method/LOOP.md`；寫手的起步任務已濃縮在 `method/prompts/write.md`，需要技法時再來讀。
 
 ## 最高標準
 
