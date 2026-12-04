@@ -17,3 +17,9 @@
 - [11｜零夜｜鐵雨——新東京霧崎工業區殲滅戰](https://github.com/XDkab1g0n/yukina-zero-night/blob/abc36b3bf0c97e5ff65e24dab3d53c7a34fbbb19/examples/full_examples_archive.md#L13971-L14677)
 
 原合併文選 01–20 的拆分前版本：[0802b933](https://github.com/XDkab1g0n/yukina-zero-night/blob/0802b933f55bd5e21908f1b4284a645ed3cf1f53/examples/selected_examples.md)。
+
+## 範文庫沿革與維護紀錄（2026-12-04 以前）
+
+保留01–20原文、選評、來源定位；21–23為校園篇新增，24為品川第二輪的局部回收。25–29為〈出席自己的葬禮〉局部回收（主要學少女感、玩心與地下地位同場成立，並非整篇推薦；[原稿與讀者意見](../workshop/20261201_出席自己的葬禮/README.md)）。新作品如有讀者明確肯定，記錄證據及可學習的效果；僅局部有價值就收專項片段，重複功能可降級或替換索引，不必刪歷史正文。避免把一篇文章的成功誤作長期固定配方。現行作品全文以stories為準；六份歷史佳作在classics獨立保存，原始合併文集與實驗檔只留固定歷史入口。
+
+[逐篇編號索引（舊文選相容入口）](selected_examples.md)
